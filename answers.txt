@@ -1,0 +1,3 @@
+Q1: package uses needs: test so Docker only builds and runs the image after both Python 3.11 and 3.12 test jobs pass; if one test job fails, package is skipped.
+Q2: Continuous Delivery keeps every tested change ready to release whenever a person approves deployment, while Continuous Deployment automatically deploys every passing change to production without manual approval.
+Q3: GitHub Actions runs on GitHub-hosted infrastructure tightly tied to GitHub repos, whereas Jenkins is self-hosted; a company chooses Jenkins when it needs full control over its own build servers or on-prem network access.
